@@ -54,64 +54,58 @@ const getLinkLabel = (link: string): string => {
       <p>{teaser}</p>
     </header>
     <div class="hero-image">
-      {
-        link ? (
-          <a
-            href={link}
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <Image
-              alt={title}
-              loading="eager"
-              src={hero}
-            />
-          </a>
-        ) : (
+      {link ? (
+        <a
+          href={link}
+          rel="noopener noreferrer"
+          target="_blank"
+        >
           <Image
             alt={title}
             loading="eager"
             src={hero}
           />
-        )
-      }
+        </a>
+      ) : (
+        <Image
+          alt={title}
+          loading="eager"
+          src={hero}
+        />
+      )}
     </div>
     <div class="content">
       <dl>
         <dt>Year</dt>
         <dd>{date.toLocaleDateString('de-CH', { year: 'numeric' })}</dd>
-        {
-          repo && (
-            <>
-              <dt>Repository</dt>
-              <dd>
-                <a
-                  href={repo}
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  {getLinkLabel(repo)}
-                </a>
-              </dd>
-            </>
-          )
-        }
-        {
-          link && (
-            <>
-              <dt>URL</dt>
-              <dd>
-                <a
-                  href={link}
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  {getLinkLabel(link)}
-                </a>
-              </dd>
-            </>
-          )
-        }
+        {repo && (
+          <>
+            <dt>Repository</dt>
+            <dd>
+              <a
+                href={repo}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                {getLinkLabel(repo)}
+              </a>
+            </dd>
+          </>
+        )}
+        {link && (
+          <>
+            <dt>URL</dt>
+            <dd>
+              <a
+                href={link}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                {getLinkLabel(link)}
+              </a>
+            </dd>
+          </>
+        )}
         <dt>Tags</dt>
         <dd>{tags.join(', ')}</dd>
       </dl>

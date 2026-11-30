@@ -42,14 +42,12 @@ const jsonLdString = generateJsonLd({
 ---
 
 <title>{resolvedTitle}</title>
-{
-  noindex && (
-    <meta
-      content="noindex, nofollow"
-      name="robots"
-    />
-  )
-}
+{noindex && (
+  <meta
+    content="noindex, nofollow"
+    name="robots"
+  />
+)}
 <meta
   content={resolvedDescription}
   name="description"
