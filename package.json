@@ -49,12 +49,12 @@
     "prettier": "~3.10.1",
     "prettier-plugin-astro": "~0.14.1",
     "sharp": "~0.35.6",
-    "stylelint": "~17.16.0",
+    "stylelint": "~18.1.0",
     "stylelint-config-html": "~2.0.0",
-    "stylelint-config-property-sort-order-smacss": "~11.2.0",
-    "stylelint-config-recommended": "~18.0.0",
-    "stylelint-order": "~8.1.3",
-    "stylelint-use-logical": "~2.1.3",
+    "stylelint-config-property-sort-order-smacss": "~12.0.0",
+    "stylelint-config-recommended": "~19.1.0",
+    "stylelint-order": "~9.0.0",
+    "stylelint-use-logical": "~3.0.0",
     "typescript": "~6.0.3",
     "typescript-eslint": "~8.74.0"
   }
