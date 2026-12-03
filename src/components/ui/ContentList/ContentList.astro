@@ -28,24 +28,22 @@ const isProject = (
 <section>
   <h1 class="visually-hidden">{title}</h1>
   <ol>
-    {
-      items.map((item, index) => (
-        <li>
-          {isProject(item) ? (
-            <ProjectTeaser
-              alternate={index % 2 === 0}
-              level="h2"
-              project={item}
-            />
-          ) : (
-            <ArticleTeaser
-              article={item}
-              level="h2"
-            />
-          )}
-        </li>
-      ))
-    }
+    {items.map((item, index) => (
+      <li>
+        {isProject(item) ? (
+          <ProjectTeaser
+            alternate={index % 2 === 0}
+            level="h2"
+            project={item}
+          />
+        ) : (
+          <ArticleTeaser
+            article={item}
+            level="h2"
+          />
+        )}
+      </li>
+    ))}
   </ol>
 </section>
 

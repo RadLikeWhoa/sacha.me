@@ -25,16 +25,14 @@ const article = (await getCollection('articles'))
   <section class="section-projects">
     <div class="projects">
       <ol class="projects-list">
-        {
-          projects.map((project) => (
-            <li>
-              <IconWell
-                elevation="high"
-                project={project}
-              />
-            </li>
-          ))
-        }
+        {projects.map((project) => (
+          <li>
+            <IconWell
+              elevation="high"
+              project={project}
+            />
+          </li>
+        ))}
       </ol>
       <p>
         This is a selection of my most recent projects. Detailed case studies
@@ -49,18 +47,16 @@ const article = (await getCollection('articles'))
       </Button>
     </div>
   </section>
-  {
-    article && (
-      <section class="section-articles">
-        <h2 class="section-title">Latest article</h2>
-        <ArticleTeaser
-          article={article}
-          level="h3"
-        />
-        <Button href="/articles/">Read more articles</Button>
-      </section>
-    )
-  }
+  {article && (
+    <section class="section-articles">
+      <h2 class="section-title">Latest article</h2>
+      <ArticleTeaser
+        article={article}
+        level="h3"
+      />
+      <Button href="/articles/">Read more articles</Button>
+    </section>
+  )}
 </Layout>
 
 <style>
